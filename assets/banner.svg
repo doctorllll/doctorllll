@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="方冬 — 律师 · 极客 · 设计师">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F0C"/>
+      <stop offset="55%" stop-color="#121816"/>
+      <stop offset="100%" stop-color="#0B0F0C"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#7CFFB2" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7CFFB2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7CFFB2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect width="1200" height="160" fill="url(#glow)"/>
+
+  <!-- blueprint sheet -->
+  <rect x="64" y="48" width="1072" height="264" fill="#121816" stroke="#243028" stroke-width="1"/>
+  <rect x="76" y="60" width="3" height="240" fill="#7CFFB2" opacity="0.75"/>
+
+  <text x="100" y="88" fill="#3D8F62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2">PROFILE SPEC · REV 03</text>
+  <text x="1096" y="88" text-anchor="end" fill="#7A8A7E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1">SHENZHEN / 卓建</text>
+
+  <text x="100" y="168" fill="#F2F7F3" font-family="Georgia, 'Times New Roman', serif" font-size="72">方冬</text>
+  <text x="280" y="160" fill="#E8C47C" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-style="italic">/ Fang Dong</text>
+
+  <text x="100" y="208" fill="#7CFFB2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="1">律师 × 极客 × 设计师</text>
+  <text x="100" y="248" fill="#7A8A7E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">Vibe Coding lawyer &amp; designer</text>
+
+  <rect x="100" y="268" width="260" height="28" fill="#7CFFB2"/>
+  <text x="230" y="287" text-anchor="middle" fill="#0B0F0C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">me.fdonglawyer.asia</text>
+
+  <!-- orbit mark -->
+  <g transform="translate(980 190)" opacity="0.9">
+    <circle r="54" fill="none" stroke="#7CFFB2" stroke-opacity="0.25" stroke-width="1"/>
+    <circle r="34" fill="none" stroke="#E8C47C" stroke-opacity="0.35" stroke-width="1"/>
+    <circle r="8" fill="#7CFFB2"/>
+    <circle cx="34" cy="-20" r="4" fill="#E8C47C"/>
+    <circle cx="-28" cy="24" r="3" fill="#b68cff"/>
+  </g>
+</svg>
