@@ -1,6 +1,6 @@
 <!--
-  Direction E · Terminal Blueprint + Living Plan
-  Banner + Tianshu feature copy + real CosmicEffortSlider GIF
+  Profile README · terminal-blueprint
+  Short intros + logos for 案齐 / 天枢；slider GIF lives in tianshu repo
 -->
 
 <div align="center">
@@ -27,20 +27,36 @@ loc    Shenzhen
 
 ## // selected works
 
+<table>
+<tr>
+<td width="72" valign="top">
+  <a href="https://github.com/zj-ai-lab/anqi">
+    <img src="./assets/anqi-icon.png" width="64" height="64" alt="案齐" />
+  </a>
+</td>
+<td valign="top">
+
 ### 01 · [案齐 ANQI](https://github.com/zj-ai-lab/anqi)
-独立律师自托管案件系统：期限引擎、台账、案件夹与人工确认式 LLM。
+
+独立律师的自托管案件工作台：确定性期限引擎、待办与开庭、律师费台账、案件夹入口，以及可选的人工确认式 AI 助理。数据在你自己的电脑或服务器上。
+
+</td>
+</tr>
+<tr>
+<td width="72" valign="top">
+  <a href="https://github.com/doctorllll/tianshu">
+    <img src="./assets/tianshu-icon.png" width="64" height="64" alt="天枢" />
+  </a>
+</td>
+<td valign="top">
 
 ### 02 · [天枢 Tianshu](https://github.com/doctorllll/tianshu)
-本机多 agent 工作台：各家 coding agent 一个入口，**会话仍归原生 harness**。
 
-- **编排模式** — 规划方出计划 → 你确认 → 自动派执行方 → 规划方验收；不过就打回，循环到过。
-- **规划模式** — 先把方案写清楚，再一键进入实施；适合「先想清楚再动手」。
-- **协作室** — 多 agent 平等协作（像群聊）：`@` 点名、交棒接力，各干擅长的事。
-- **思考等级滑块** — 星尘 → 星系六档天体旋钮，拖动切换推理强度（真实 UI）：
+本机多 agent 工作台：各家 coding agent 一个入口，会话仍归原生 harness。重点能力包括**编排模式**、**规划模式**、**协作室**，以及按模型变化的思考强度滑块。
 
-<div align="center">
-  <img src="./assets/tianshu-thinking-slider.gif" alt="天枢思考等级滑块" width="520" />
-</div>
+</td>
+</tr>
+</table>
 
 ### 03 · [爽律 Skill](https://github.com/zj-ai-lab/shuanglv-legal-skills)
 中国律师实务 Agent Skills（蔡诗爽律师主导 · 公开共创）。
