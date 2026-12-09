@@ -1,6 +1,6 @@
 <!--
-  Profile README · terminal-blueprint · v2 alignment
-  Twin featured cards (案齐 / 天枢) + compact secondary row
+  Profile README · terminal-blueprint · v3 twin cards
+  Matched 256² tiles · equal cells · parallel copy
 -->
 
 <div align="center">
@@ -39,10 +39,9 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <br />
+    <td align="center" width="50%">
       <a href="https://github.com/zj-ai-lab/anqi">
-        <img src="./assets/anqi-icon.png" width="96" height="96" alt="案齐 ANQI" />
+        <img src="./assets/tile-anqi.png" width="88" height="88" alt="案齐 ANQI" />
       </a>
       <br /><br />
       <a href="https://github.com/zj-ai-lab/anqi"><b>案齐 ANQI</b></a>
@@ -51,20 +50,19 @@
       <br /><br />
       独立律师自托管案件工作台
       <br />
-      期限 · 台账 · 案件夹 · 人工确认式 AI
+      期限 · 台账 · 案件夹 · 确认式 AI
       <br /><br />
     </td>
-    <td align="center" valign="top" width="50%">
-      <br />
+    <td align="center" width="50%">
       <a href="https://github.com/doctorllll/tianshu">
-        <img src="./assets/tianshu-icon.png" width="96" height="96" alt="天枢 Tianshu" />
+        <img src="./assets/tile-tianshu.png" width="88" height="88" alt="天枢 Tianshu" />
       </a>
       <br /><br />
       <a href="https://github.com/doctorllll/tianshu"><b>天枢 Tianshu</b></a>
       <br />
       <code>02 · Agent Workbench</code>
       <br /><br />
-      本机多 agent 工作台 · 会话归原生
+      本机多 agent 工作台
       <br />
       编排 · 规划 · 协作室 · 思考强度
       <br /><br />
@@ -76,17 +74,17 @@
 
 <table>
   <tr>
-    <td align="center" valign="top" width="33%">
+    <td align="center" width="33%">
       <a href="https://github.com/zj-ai-lab/shuanglv-legal-skills"><b>爽律 Skill</b></a>
       <br />
       <sub>律师实务 Agent Skills · 共创</sub>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" width="33%">
       <a href="https://github.com/zj-ai-lab/retainer-agreement-skill"><b>委托代理合同</b></a>
       <br />
       <sub>自有模板 → 可签字 .docx</sub>
     </td>
-    <td align="center" valign="top" width="33%">
+    <td align="center" width="33%">
       <a href="https://github.com/doctorllll/dsh-living-plan"><b>DSH Living Plan</b></a>
       <br />
       <sub>会话活计划 · 压缩后仍在</sub>
