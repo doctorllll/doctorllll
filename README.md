@@ -9,10 +9,10 @@
 
 <div align="center"><br /><img src="./assets/rule.svg" width="880" height="9" alt="" /></div>
 
-<div align="center"><b>律师 × 极客 × 设计师</b><br />
-<sub>广东卓建律师事务所　·　婚姻家事　·　深圳</sub><br />
+<div align="center"><b>深圳执业律师　·　婚姻家事 / 民商事</b><br />
+<sub>广东卓建律师事务所　·　Vibe Coding lawyer &amp; designer</sub><br />
 <br />
-把婚姻家事与民商事诉讼，做成能跑的产品。<br />
+做诉讼，也写代码 —— 把案件管理、检索与文书流程做成能跑的产品。<br />
 <br />
 <a href="https://me.fdonglawyer.asia/"><b>me.fdonglawyer.asia&nbsp;↗</b></a></div>
 
