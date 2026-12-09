@@ -5,7 +5,7 @@
   hero / 分节线是 SVG（唯一能控制字距与配色的手段），正文与链接都是可选中真文本。
 -->
 
-<div align="center"><img src="./assets/hero.svg" width="880" alt="方冬 Fang Dong — 律师 × 极客 × 设计师 · Vibe Coding lawyer &amp; designer" /></div>
+<div align="center"><img src="./assets/hero.svg?v=05" width="880" alt="方冬 Fang Dong — 律师 × 极客 × 设计师 · Vibe Coding lawyer &amp; designer" /></div>
 
 <div align="center"><br /><img src="./assets/rule.svg" width="880" height="9" alt="" /></div>
 
