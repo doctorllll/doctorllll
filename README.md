@@ -5,14 +5,14 @@
   hero / 分节线是 SVG（唯一能控制字距与配色的手段），正文与链接都是可选中真文本。
 -->
 
-<div align="center"><img src="./assets/hero.svg" width="880" alt="方冬 / Fang Dong — 律师 × 极客 × 设计师" /></div>
+<div align="center"><img src="./assets/hero.svg" width="880" alt="方冬 Fang Dong — 律师 × 极客 × 设计师 · Vibe Coding lawyer &amp; designer" /></div>
 
 <div align="center"><br /><img src="./assets/rule.svg" width="880" height="9" alt="" /></div>
 
 <div align="center"><b>深圳执业律师　·　婚姻家事 / 民商事</b><br />
-<sub>广东卓建律师事务所　·　Vibe Coding lawyer &amp; designer</sub><br />
+<sub>广东卓建律师事务所　·　深圳</sub><br />
 <br />
-做诉讼，也写代码 —— 把案件管理、检索与文书流程做成能跑的产品。<br />
+案件管理、法律检索、文书流程，都自己做成了产品。<br />
 <br />
 <a href="https://me.fdonglawyer.asia/"><b>me.fdonglawyer.asia&nbsp;↗</b></a></div>
 
