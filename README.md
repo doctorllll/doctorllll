@@ -1,6 +1,7 @@
 <!--
-  Profile README · terminal-blueprint · v5 md center
-  Equal full-bleed tiles · HTML align=center · no works-board image
+  Profile README · terminal-blueprint · v6
+  GitHub 的 table 被强制 display:block；块级元素无法居中，
+  故 works 改为纯 inline 居中竖排（img / a / code / sub 都是行内元素）。
 -->
 
 <div align="center">
@@ -37,41 +38,17 @@
 
 </div>
 
-<!-- GitHub Markdown 居中：div/td align="center"；双卡等宽 width=50% -->
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <p align="center">
-        <a href="https://github.com/zj-ai-lab/anqi">
-          <img src="./assets/tile-anqi.png" width="88" height="88" alt="案齐 ANQI" />
-        </a>
-      </p>
-      <p align="center">
-        <a href="https://github.com/zj-ai-lab/anqi"><b>案齐 ANQI</b></a><br />
-        <code>01 · Case OS</code>
-      </p>
-      <p align="center">
-        独立律师自托管案件工作台<br />
-        期限 · 台账 · 案件夹 · 确认式 AI
-      </p>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <p align="center">
-        <a href="https://github.com/doctorllll/tianshu">
-          <img src="./assets/tile-tianshu.png" width="88" height="88" alt="天枢 Tianshu" />
-        </a>
-      </p>
-      <p align="center">
-        <a href="https://github.com/doctorllll/tianshu"><b>天枢 Tianshu</b></a><br />
-        <code>02 · Agent Workbench</code>
-      </p>
-      <p align="center">
-        本机多 agent 工作台<br />
-        编排 · 规划 · 协作室 · 思考强度
-      </p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/zj-ai-lab/anqi"><img src="./assets/tile-anqi.png" width="48" height="48" alt="案齐 ANQI" /></a>
+
+<a href="https://github.com/zj-ai-lab/anqi"><b>案齐 ANQI</b></a>　<code>01 · Case OS</code><br />
+<sub>独立律师自托管案件工作台　·　期限 · 台账 · 案件夹 · 确认式 AI</sub>
+
+<br /><br />
+
+<a href="https://github.com/doctorllll/tianshu"><img src="./assets/tile-tianshu.png" width="48" height="48" alt="天枢 Tianshu" /></a>
+
+<a href="https://github.com/doctorllll/tianshu"><b>天枢 Tianshu</b></a>　<code>02 · Agent Workbench</code><br />
+<sub>本机多 agent 工作台　·　编排 · 规划 · 协作室 · 思考强度</sub>
 
 <br />
 
