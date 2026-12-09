@@ -16,7 +16,13 @@
 <br />
 <a href="https://me.fdonglawyer.asia/"><b>me.fdonglawyer.asia&nbsp;↗</b></a></div>
 
-<div align="center"><br /><br /><img src="./assets/rule-works.svg" width="880" height="32" alt="Selected works" /></div>
+<div align="center"><br /><br /><img src="./assets/rule-skill.svg" width="880" height="32" alt="Featured skill" /></div>
+
+<div align="center"><br /><a href="https://skillpay.alipay.com/shelf/product?productId=P0806000216870933&amp;merchantId=2088702453458134"><b>案件检索研判</b></a>　·　case-research<br />
+从案情出发做针对性检索，交付每句话都能点开出处的报告。<br />
+<sub>接洽初判 · 立案准备 · 审理专项 · 上诉评估　/　SkillPay 上架</sub></div>
+
+<div align="center"><br /><br /><img src="./assets/rule-works-02.svg" width="880" height="32" alt="Selected works" /></div>
 
 <div align="center"><br /><a href="https://github.com/zj-ai-lab/anqi"><img src="./assets/tile-anqi.png" width="56" height="56" alt="案齐 ANQI" /></a><br />
 <a href="https://github.com/zj-ai-lab/anqi"><b>案齐 ANQI</b></a>　·　独立律师自托管的案件工作台<br />
@@ -28,7 +34,7 @@
 <a href="https://github.com/doctorllll/tianshu"><b>天枢 Tianshu</b></a>　·　本机多 agent 工作台<br />
 <sub>编排 · 规划 · 协作室 · 思考强度</sub></div>
 
-<div align="center"><br /><br /><img src="./assets/rule-tools.svg" width="880" height="32" alt="Tooling and skills" /></div>
+<div align="center"><br /><br /><img src="./assets/rule-tools-03.svg" width="880" height="32" alt="Tooling and skills" /></div>
 
 <div align="center"><br /><a href="https://github.com/zj-ai-lab/shuanglv-legal-skills">爽律 Skill</a>　·　<a href="https://github.com/zj-ai-lab/retainer-agreement-skill">委托代理合同</a>　·　<a href="https://github.com/doctorllll/dsh-living-plan">DSH Living Plan</a><br />
 <sub>律师实务 Skills · 共创　/　自有模板 → .docx　/　会话活计划</sub></div>
